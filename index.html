@@ -3,7 +3,66 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Culturama</title>
+		<title>Pesquisa Culturama</title>
 	</head>
-	<body></body>
+	<body>
+		<header>
+			<h1>Pesquisa Online Culturama</h1>
+		</header>
+		<main>
+			<section class="section__user-personal-data--index">
+				<form action="" method="get">
+					<fieldset>
+						<legend>Dados Pessoais</legend>
+						<label for="userName">Nome*</label>
+						<input
+							type="text"
+							name="userName"
+							id="input__user-name--index"
+							required
+						/>
+						<br />
+						<label for="userAge">Idade*</label>
+						<input
+							type="number"
+							name="userAge"
+							id="input__user-age--index"
+							required
+							min="12"
+							max="100"
+						/>
+						<br />
+						<label for="userBirthdate">Data de Nascimento</label>
+						<input
+							type="date"
+							name="userBirthdate"
+							id="input__user-birthdate--index"
+						/>
+						<br />
+						<label for="userEmail">E-mail*</label>
+						<input
+							type="email"
+							name="userEmail"
+							id="input__user-email--index"
+							required
+						/>
+						<br />
+						<label for="userPhoneNumber">Telefone</label>
+						<input
+							type="tel"
+							name="userPhoneNumber"
+							id="input__user-phone-number--index"
+							pattern="[0-9]{11}"
+							placeholder="991234567"
+						/>
+						<br />
+						<label for="userImage">Upload de foto</label>
+						<input type="file" accept="image/*" name="userImage" />
+						<br />
+					</fieldset>
+					<button type="submit">Enviar</button>
+				</form>
+			</section>
+		</main>
+	</body>
 </html>
