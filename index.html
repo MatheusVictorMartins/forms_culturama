@@ -139,7 +139,7 @@
 							autocomplete="address-level2"
 							placeholder="Ex.: São Paulo"
 						/>
-					</fieldset> -->
+					</fieldset> 
 					<fieldset>
 						<legend>Hábitos</legend>
 						<p>Selecione suas Redes Sociais:</p>
@@ -197,6 +197,60 @@
 							id="input__favorite-color--index"
 							list="datalist__user-favorite-color"
 						/>
+					</fieldset>-->
+					<fieldset>
+						<legend>Feedback</legend>
+						<p>Como foi sua experiência?</p>
+						<div style="display: flex; gap: 20px">
+							<div style="display: flex; flex-direction: column">
+								<input
+									type="radio"
+									name="userSatisfaction"
+									id="input__user-satisfaction-great--index"
+									value="otima"
+								/>
+								<label for="input__user-satisfaction-great--index">Ótima</label>
+							</div>
+							<div style="display: flex; flex-direction: column">
+								<input
+									type="radio"
+									name="userSatisfaction"
+									id="input__user-satisfaction-good--index"
+									value="boa"
+								/>
+								<label for="input__user-satisfaction-good--index">Boa</label>
+							</div>
+							<div style="display: flex; flex-direction: column">
+								<input
+									type="radio"
+									name="userSatisfaction"
+									id="input__user-satisfaction-regular--index"
+									value="regular"
+								/>
+								<label for="input__user-satisfaction-regular--index"
+									>Regular</label
+								>
+							</div>
+							<div style="display: flex; flex-direction: column">
+								<input
+									type="radio"
+									name="userSatisfaction"
+									id="input__user-satisfaction-bad--index"
+									value="ruim"
+								/>
+								<label for="input__user-satisfaction-bad--index">Ruim</label>
+							</div>
+						</div>
+						<label for="textarea__user-commentary--index"
+							>Se possível nos conte se gostaria de algo melhor</label
+						>
+						<textarea
+							name="userCommentary"
+							id="textarea__user-commentary--index"
+							rows="10"
+							style="width: 100%; max-width: 800px; max-height: 300px"
+							placeholder="Insira seu comentário e feedback aqui"
+						></textarea>
 					</fieldset>
 					<button type="submit">Enviar</button>
 				</form>
