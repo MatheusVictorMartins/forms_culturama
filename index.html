@@ -63,10 +63,20 @@
 							id="input__user-phone-number--index"
 							pattern="[0-9]{11}"
 							placeholder="991234567"
+							aria-describedby="index__phoneHelpSmall"
 						/>
+						<small id="index__phoneHelpSmall"
+							>*Preencha com 11 dígitos no formato: DDD + número sem espaços ou
+							hífen</small
+						>
 						<br />
-						<label for="userImage">Upload de foto</label>
-						<input type="file" accept="image/*" name="userImage" />
+						<label for="index__userImageInput">Upload de foto</label>
+						<input
+							type="file"
+							accept="image/*"
+							name="userImage"
+							id="index__userImageInput"
+						/>
 						<br />
 					</fieldset>
 					<fieldset class="fieldset__user-profile-data--index">

@@ -33,7 +33,7 @@ form {
 }
 
 fieldset {
-	padding: 15px;
+	padding: 40px;
 	border: 2px solid #cccccc;
 	border-radius: 10px;
 }
@@ -72,6 +72,16 @@ input[type="checkbox"] {
 input[type="color"] {
 	width: 40px;
 	padding: 0;
+}
+
+input#input__user-phone-number--index {
+	margin-bottom: 0;
+}
+
+small {
+	display: inline-block;
+	margin-bottom: 20px;
+	color: red;
 }
 
 label {
