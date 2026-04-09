@@ -74,7 +74,7 @@ input[type="color"] {
 	padding: 0;
 }
 
-input#input__user-phone-number--index {
+.aria_input {
 	margin-bottom: 0;
 }
 
