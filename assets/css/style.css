@@ -1,9 +1,145 @@
+/* Reset */
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
 /* Fonts configuration */
 
 body {
 	font-family: "Work Sans", sans-serif;
+	background-color: #f9f9f9;
 }
 
 h1 {
 	font-family: "Fjalla One", sans-serif;
+}
+main {
+	width: 100%;
+	max-width: 700px;
+	margin: 0 auto;
+}
+
+header {
+	text-align: center;
+	margin-bottom: 20px;
+}
+form {
+	background-color: #ffffff;
+	padding: 15px;
+	border-radius: 10px;
+}
+
+fieldset {
+	padding: 15px;
+	border: 2px solid #cccccc;
+	border-radius: 10px;
+}
+
+input,
+select,
+textarea {
+	width: 100%;
+	padding: 10px;
+	border: 1px solid #cccccc;
+	border-radius: 5px;
+	margin-bottom: 20px;
+}
+
+legend {
+	font-weight: bold;
+	padding-inline: 10px;
+	font-size: 18px;
+}
+
+form {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+}
+
+img {
+	width: 100px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+	width: auto;
+}
+
+input[type="color"] {
+	width: 40px;
+	padding: 0;
+}
+
+label {
+	display: inline-block;
+	margin-bottom: 5px;
+}
+
+input:invalid,
+select:invalid,
+textarea:invalid {
+	border-color: red;
+}
+
+input:valid,
+select:valid,
+textarea:valid {
+	border-color: green;
+}
+
+p {
+	margin-bottom: 10px;
+}
+
+div.index__button-area {
+	display: flex;
+	justify-content: space-between;
+	gap: 20px;
+}
+
+button {
+	padding: 10px;
+	border: 1px solid #cccccc;
+	border-radius: 10px;
+	cursor: pointer;
+	background-color: #ffffff;
+}
+
+button.index__submit-button {
+	width: 50%;
+	background-color: green;
+	color: #ffffff;
+	transition: width ease-in-out 0.2s;
+}
+
+button.index__submit-button:hover {
+	width: 55%;
+	background-color: greenyellow;
+	color: black;
+}
+
+button.index__reset-button {
+	width: 30%;
+	background-color: gray;
+	transition: width ease-in-out 0.2s;
+}
+
+button.index__reset-button:hover {
+	width: 35%;
+	background-color: orange;
+}
+
+h1.sucesso__title {
+	color: green;
+}
+
+main.sucesso__main-content {
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+	padding-block: 100px;
 }
