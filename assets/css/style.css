@@ -78,3 +78,68 @@ label {
 	display: inline-block;
 	margin-bottom: 5px;
 }
+
+input:invalid,
+select:invalid,
+textarea:invalid {
+	border-color: red;
+}
+
+input:valid,
+select:valid,
+textarea:valid {
+	border-color: green;
+}
+
+p {
+	margin-bottom: 10px;
+}
+
+div.index__button-area {
+	display: flex;
+	justify-content: space-between;
+	gap: 20px;
+}
+
+button {
+	padding: 10px;
+	border: 1px solid #cccccc;
+	border-radius: 10px;
+	cursor: pointer;
+	background-color: #ffffff;
+}
+
+button.index__submit-button {
+	width: 50%;
+	background-color: green;
+	color: #ffffff;
+	transition: width ease-in-out 0.2s;
+}
+
+button.index__submit-button:hover {
+	width: 55%;
+	background-color: greenyellow;
+	color: black;
+}
+
+button.index__reset-button {
+	width: 30%;
+	background-color: gray;
+	transition: width ease-in-out 0.2s;
+}
+
+button.index__reset-button:hover {
+	width: 35%;
+	background-color: orange;
+}
+
+h1.sucesso__title {
+	color: green;
+}
+
+main.sucesso__main-content {
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+	padding-block: 100px;
+}
